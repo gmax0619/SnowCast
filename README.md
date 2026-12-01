@@ -1,7 +1,6 @@
 # SnowForecastingApp
 A simple app that uses a locally hosted LLM to provide a detailed forecast for snow conditions in Colorado's major mountain passes.
-or
-A local-first mountain snow forecasting dashboard built with **Python**, **Streamlit**, and a **local LLM (Llama 3.2 via Ollama)**. 
+Built with **Python**, **Streamlit**, and a **local LLM (Llama 3.2 via Ollama)**. 
 
 Unlike hype-driven consumer snow apps that emphasize single outlier model runs without context, this tool pairs deterministic meteorological calculations with 30 years of historical station data—using a lightweight local language model strictly as an objective forecaster analyst.
 
