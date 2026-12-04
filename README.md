@@ -23,7 +23,7 @@ The project separates deterministic physics and data processing from natural-lan
 berthoud_snow_app/
 ├── data_engine.py        # Fetches NWS hourly forecasts + 30-yr NRCS SNOTEL SWE & computes SLR
 ├── llm_analyst.py        # Sends compact JSON stats to local Ollama (Llama 3.2) with offline fallback
-└── Weather-Forecasting-App.py                # Streamlit + Plotly interactive dashboard
+└── Weather--app--test.py                # Streamlit + Plotly interactive dashboard
 ```
 
 | Layer | Technology | Purpose |
@@ -51,7 +51,7 @@ python -m pip install streamlit pandas numpy requests plotly
 ### 3. Run the Dashboard
 Navigate to the project directory and launch the Streamlit server:
 ```bash
-python -m streamlit run Weather-Forecasting-App.py
+python -m streamlit run Weather--app--test.py
 ```
 The dashboard will open automatically at `http://localhost:8501`.
 
