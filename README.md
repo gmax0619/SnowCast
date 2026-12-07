@@ -1,17 +1,17 @@
-# SnowForecastingApp
+# SnowCast
 A simple app that uses a locally hosted LLM to provide a detailed forecast for snow conditions in Colorado's major mountain passes.
 Built with **Python**, **Streamlit**, and a **local LLM (Llama 3.2 via Ollama)**. 
 
-Unlike hype-driven consumer snow apps that emphasize single outlier model runs without context, this tool pairs deterministic meteorological calculations with 30 years of historical station data—using a lightweight local language model strictly as an objective forecaster analyst.
+This tool pairs deterministic meteorological calculations with 30 years of historical station data—using a lightweight LOCAL language model as an objective forecaster analyst.
 
 ---
 
 ## Key Features
 
-* **Forecast Spread Over Single-Number Hype:** Compares a conservative 10:1 baseline against temperature-adjusted Snow-to-Liquid Ratio (SLR) estimates using live 7-day hourly data from the **National Weather Service (NWS)** at Berthoud Pass's summit elevation (`11,307 ft`).
+* **Forecast Spread Over Single-Number Hype:** Compares a conservative 10:1 baseline against temperature-adjusted Snow-to-Liquid Ratio (SLR) estimates using live 7-day hourly data from the **National Weather Service (NWS)**. 
 * **Snow Quality & Wind Transport Metrics:** Maps active storm temperatures to empirical SLR tiers (separating dry "champagne powder" from dense base-builders) and flags peak ridge wind speeds for cross-loading risk.
 * **30-Year Historical SNOTEL Context:** Queries 30 years of daily Snow Water Equivalent (SWE) records from **USDA NRCS SNOTEL Station #335 (Berthoud Summit)** to rank incoming storm moisture by historical percentile for the exact calendar week.
-* **Hallucination-Free Local AI Briefing:** Feeds a compact, structured JSON summary into a local **Llama 3.2 (`1b`)** model via Ollama (`localhost:11434`) to generate a 3-bullet backcountry briefing—with an automatic rule-based meteorological fallback if the local LLM is offline.
+* **Local AI Briefing:** Feeds a compact, structured JSON summary into a local **Llama 3.2 (`1b`)** model via Ollama (`localhost:11434`) to generate a 3-bullet backcountry briefing—with an automatic rule-based meteorological fallback if the local LLM is offline.
 
 ---
 
