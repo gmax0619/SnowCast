@@ -1,0 +1,35 @@
+﻿# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets & local config
+.env
+.env.*
+*.pem
+*.key
+
+# Local LLM models & large data caches
+*.gguf
+*.bin
+*.safetensors
+data/*.parquet
+data/*.csv
+
+# Streamlit & IDE
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# Windows & macOS OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
